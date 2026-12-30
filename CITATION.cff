@@ -1,0 +1,26 @@
+message: "If you use this software or case study, please cite it using the metadata below."
+type: software
+title: "sub-100nm-mems-antistiction-sim: Sub-100 nm MEMS Actuation & Forward-Monotone Gated Anti-Stiction Framework"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/Abhishek1033ubuntu/sub-100nm-mems-antistiction-sim"
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    affiliation: "Independent Researcher (Madhya Pradesh, India)"
+keywords:
+  - mems
+  - nems
+  - anti-stiction
+  - casimir
+  - monte-carlo
+  - state-machine
+  - in-silico
+abstract: >
+  In-silico Proof of Concept evaluating sub-100 nm electrostatic MEMS/NEMS
+  actuation margins, unit-consistent bug-challenge falsification, 3-task
+  single-die non-interference, and a 5,000-shot forward-monotone Monte Carlo
+  operating envelope using biphasic electrostatic pull-off and charge-bleed
+  conditioning.
