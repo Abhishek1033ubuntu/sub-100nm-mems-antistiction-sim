@@ -9,7 +9,8 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Abhishek1033ubuntu/sub-100nm-mems-antistiction-sim/blob/main/notebooks/sub_100nm_mems_antistiction_colab.ipynb)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X)
 [![Gemini AI](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4.svg)](#acknowledgements--gemini-support)
-[![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-00457C.svg)](https://www.paypal.me/Abhishek1033ubuntu)
+[![Sponsor](https://img.shields.io/badge/Sponsor-PayPal-00457C.svg)](https://www.paypal.me/Abhishek1033ubuntu)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25802225-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25802225)  
 
 ---
 
