@@ -7,6 +7,13 @@ This repository (`sub-100nm-mems-antistiction-sim`) documents an in-silico Proof
 - **Control architecture:** Forward-monotone, non-bypassable state machine (`HOLD_VERIFY -> NO_GO_TRIP -> GATED_RECOVERY -> POST_CHECK -> HOLD_VERIFY | QUARANTINE`), capped at `max_retries = 3` with explicit role-indexed channel descriptors (`prior_latched`, `active_target`, `witness`).
 - **Primary recovery source:** Biphasic electrostatic pull-off and charge-bleed conditioning (`2.5 mW / 500 ns`, `1.25 nJ` nominal proxy, `28+ dB` isolation), selected over optical/X-ray beams to avoid oxide ionization trapping.
 
+---
+
+![MEMS Package & Cavity Context](figures/mems_package_cavity_architecture.png) | **Packaging Context:** Illustrates hermetic cavity framing, standoff dimples, capacitive readout feedback, and sub-100 nm gap constraints. |
+| ![MEMS Actuator Modalities](figures/mems_actuator_modalities.png) | **Actuation & Recovery Context:** Compares electrostatic parallel-plate, comb-drive, bimorph, and micro-magnetic architectures alongside non-beam recovery options. |
+
+---
+
 ## 2. Final 5,000-Shot Monte Carlo Operating Envelope (R0–R4)
 Source: `biphasic_electrostatic` (`n_mc = 5,000` per regime, Wilson 95% confidence intervals).
 
