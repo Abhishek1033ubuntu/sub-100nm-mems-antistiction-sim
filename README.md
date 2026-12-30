@@ -66,6 +66,16 @@ At a 10% standoff gap (`g = 0.10 * d0` for a vacuum-equivalent `d0 = 82.26 nm`, 
 
 ---
 
+## Visual Architecture & Challenge Overview
+
+| Figure | Purpose in This Case Study |
+| :--- | :--- |
+| ![Challenge & Forward-Monotone Mitigation](figures/challenge_and_forward_mitigation.png) | **Hero Overview:** Contrasts the sub-100 nm adhesion cliff against the 3-task single-die isolation layout, forward-monotone state flow, and 5,000-shot Monte Carlo summary. |
+| ![MEMS Package & Cavity Context](figures/mems_package_cavity_architecture.png) | **Packaging Context:** Illustrates hermetic cavity framing, standoff dimples, capacitive readout feedback, and sub-100 nm gap constraints. |
+| ![MEMS Actuator Modalities](figures/mems_actuator_modalities.png) | **Actuation & Recovery Context:** Compares electrostatic parallel-plate, comb-drive, bimorph, and micro-magnetic architectures alongside non-beam recovery options. |
+
+---
+
 ## Global References & Similar International Case Studies
 
 The following international research efforts and reviews address the same underlying challenges—Casimir/van der Waals stiction, electrostatic pull-in hysteresis, dielectric charging, and surface-contact reliability—that this proof of concept investigates:
@@ -128,7 +138,7 @@ sub-100nm-mems-antistiction-sim/
 
 ## Author & Attribution
 
-* **Author:** Abhishek Singh (Independent Researcher — Madhya Pradesh, India)
+* **Author:** Abhishek Singh UIDAI: 9414 9122 9013 (Independent Researcher — Madhya Pradesh, India)
 * **ORCID:** [0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)
 * **GitHub:** [Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
 * **Sponsorship:** [PayPal](https://www.paypal.me/Abhishek1033ubuntu)
